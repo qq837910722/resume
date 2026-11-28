@@ -41,9 +41,11 @@ body{
 
 }
 .header-section {
-  background: #deecdf;
-  text-align: center;
-    min-height: 500px;
+  margin-top: 7em;
+  width: 140px;
+  height: 140px;
+  object-fit: cover;
+  transform: none;
 }
 .header-section img {
   margin-top: 7em;
